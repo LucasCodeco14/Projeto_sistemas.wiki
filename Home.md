@@ -16,21 +16,6 @@
 <br/>
 
 </h1>
-<h1 align="justify" style="line-height: 150%"><a name="_heading=h.30j0zll"></a>
-<br/>
-<br/>
-
-</h1>
-<h1 align="justify" style="line-height: 150%"><a name="_heading=h.1fob9te"></a>
-<br/>
-<br/>
-
-</h1>
-<h1 align="justify" style="line-height: 150%"><a name="_heading=h.3znysh7"></a>
-<br/>
-<br/>
-
-</h1>
 <p align="center" style="line-height: 150%; page-break-inside: avoid; margin-bottom: 0.11cm; page-break-after: avoid"><a name="_heading=h.2et92p0"></a>
 <font size="6" style="font-size: 26pt"><b>DOCUMENTAÇÃO DO PROJETO
 &lt;xxxxxx&gt;</b></font></p>
