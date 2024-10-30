@@ -27,12 +27,8 @@
 
 Nome | Papel
 -- | --
-Nome do Integrante do Grupo | <Desenvolvedor, Product Owner, Scrum Master> Um membro pode 			assumir mais de um papel.
-  |  
-  |  
-  |  
-  |  
-  |  
+ Lucas Codeco |  Desenvolvedor, Product Owner, Scrum Master
+
 
 
 <h1 align="justify" style="line-height: 150%"><a name="_heading=h.2xcytpi"></a>
